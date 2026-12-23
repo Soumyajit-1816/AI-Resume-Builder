@@ -97,9 +97,10 @@ The app takes **unstructured user input** (education, experience, projects, skil
 
 This project **does NOT expose any API keys**.
 
-* Users must enter their **own API key**
-* Key is stored **locally in the browser**
-* The key is **never logged, shared, or sent anywhere else**
+* Users provide their own API key
+* The key is stored locally in the browser using `localStorage`
+* The key is sent to the selected AI provider (Groq or Cohere) when generating a resume
+* No backend server is used to store API keys
 
 Example:
 
@@ -143,8 +144,8 @@ Ensures compatibility with:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ai-resume-builder.git
-cd ai-resume-builder
+git clone https://github.com/Soumyajit-1816/AI-Resume-Builder.git
+cd AI-Resume-Builder
 ```
 
 ### 2️⃣ Open in Browser
